@@ -1,13 +1,14 @@
-Text controls
+Text controls are used to display text. 
+Text can either be static text or a bound variable
 
-
-Value
+# Properties
+## Value
 The string being displayed within the text control
 
-TxtElement
+## TxtElement
 Used to select typography preset. 
 
-Settings
+## Settings
 Used to control the font/typography settings for this specific text cotnrol
 
 
