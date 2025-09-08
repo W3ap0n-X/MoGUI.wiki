@@ -1,0 +1,1 @@
+A Canvas is the base UI area housing all the panels and controls for a MoGUI GUI. 
