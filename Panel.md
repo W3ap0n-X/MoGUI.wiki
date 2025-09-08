@@ -4,12 +4,12 @@ Each panel has it's own self contained layout and maintains a list of it's child
 The panel is responsible for updating it's controls
 When a panel is hidden, or disabled, it's child controls are not updated
 
+# The Main Panel
+Each instance of a MoGUI GUI comes with a main panel by default.  This is a toplevel panel that acts as the master controller for the entire GUI as well as it's other toplevel panels.
+
 # Toplevel Panels
 Toplevel Panels act as parent windows for controls and subpanels. 
 Toplevel panels come with a header that includes a title a minimize button and a hide button 
-
-## The Main Panel
-Each instance of a MoGUI GUI comes with a main panel by default.  This is a toplevel panel that acts as the master controller for the entire GUI as well as it's other toplevel panels.
 
 # Sub Panels
 Subpanels are panels that are embedded within another subpanel or toplevel panel. These can be used to effectively create sections. 
