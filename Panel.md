@@ -8,19 +8,34 @@ The panel is responsible for updating it's controls
 When a panel is hidden, or disabled, it's child controls are not updated
 
 ## Types of Panels
-### The Main Panel
-Each instance of a MoGUI GUI comes with a main panel by default.  This is a toplevel panel that acts as the master controller for the entire GUI as well as it's other toplevel panels.
 
 ### Toplevel Panels
 Toplevel Panels act as parent windows for controls and subpanels. 
-Toplevel panels come with a header that includes a title a minimize button and a hide button 
+#### Header
+Toplevel panels come with a header that includes a title a minimize button and a hide button.
+If the panel is minimized or hidden, updates to it's child controls are paused.
 
 ### Sub Panels
 Subpanels are panels that are embedded within another subpanel or toplevel panel. These can be used to effectively create sections. 
-Subpanels have the option to include their own Header which will include a button to collapse the subpanel and pause it's control updates
+#### Header(optional)
+Subpanels have the option to include their own Header with a minimize button to collapse the subpanel
+If the panel is minimized, updates to it's child controls are paused.
 
-## Layout
+### [The Main Panel](https://github.com/W3ap0n-X/MoGUI/wiki/Canvas#main-the-main-panel)
 
+## Container
+The Container of a panel is the area where controls will be displayed and is the toplevel of the panel's layout
+
+### Scrollable Content
+#### Toplevel Panels
+Toplevel panel containers are all scrollable to ensure best size and fit of content with minimal required user action.
+
+#### Sub Panels
+The container includes an option to add a scrollarea which will cause the subpanel to size based on it's layout container.
+By default the scrollarea is not included and the panel will size based on it's child controls so keep this in mind when adding a scroll area as you may need to adjust the row of the subpanel to see scrollable content.
+
+
+### [Layout](https://github.com/W3ap0n-X/MoGUI/wiki/Layout)
 
 # Usage
 ## Adding panels
