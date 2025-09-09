@@ -12,5 +12,21 @@ Used to select typography preset.
 Used to control the font/typography settings for this specific text cotnrol
 
 
-Usage
+# Usage
+```mermaid
+flowchart TD
+    A[Text Control]
+    AA[Text]
+    AB[OnUpdateAction]
+    AC[OnEditAction]
+    B[Game Variable]
+
+
+A-->AB
+A-->AC
+AB-->AA
+B-->AB
+AA-->AC
+AC-->B
+```
 todo
