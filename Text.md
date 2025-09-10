@@ -14,19 +14,32 @@ Used to control the font/typography settings for this specific text cotnrol
 
 # Usage
 ```mermaid
-flowchart TD
-    A[Text Control]
-    AA[Text]
-    AB[OnUpdateAction]
-    AC[OnEditAction]
-    B[Game Variable]
+%%{init: {
+  "theme": "neutral",
+  "flowchart": {
+    "defaultRenderer": "elk"
+  },
+  "elk": {
+    "mergeEdges": false,
+    "nodePlacementStrategy": "NETWORK_SIMPLEX"
+  }, "layout" : "elk"
 
+}}%%
+flowchart LR
 
-A-->AB
-A-->AC
-AB-->AA
-B-->AB
-AA-->AC
-AC-->B
+        Start --> Decision
+        Decision -- Yes --> Continue --> Start
+        Decision -- No --> Stop
+
+```
+```mermaid
+flowchart LR
+        Start --> Decision
+        Decision -- Yes --> Continue --> Start
+        Decision -- No --> Stop
+
+```
+```mermaid
+info
 ```
 todo
