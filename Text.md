@@ -13,33 +13,5 @@ Used to control the font/typography settings for this specific text cotnrol
 
 
 # Usage
-```mermaid
-%%{init: {
-  "theme": "neutral",
-  "flowchart": {
-    "defaultRenderer": "elk"
-  },
-  "elk": {
-    "mergeEdges": false,
-    "nodePlacementStrategy": "NETWORK_SIMPLEX"
-  }, "layout" : "elk"
 
-}}%%
-flowchart LR
-
-        Start --> Decision
-        Decision -- Yes --> Continue --> Start
-        Decision -- No --> Stop
-
-```
-```mermaid
-flowchart LR
-        Start --> Decision
-        Decision -- Yes --> Continue --> Start
-        Decision -- No --> Stop
-
-```
-```mermaid
-info
-```
 todo
